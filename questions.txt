@@ -1,0 +1,901 @@
+Category:Tech
+Difficulty:Easy
+Question:What does RAM stand for?
+A:Random Access Memory
+B:Read Access Memory
+C:Rapid Analysis Module
+D:Run Active Memory
+Correct:A
+
+Category:Tech
+Difficulty:Easy
+Question:Which company developed the iPhone?
+A:Samsung
+B:Microsoft
+C:Apple
+D:Google
+Correct:C
+
+Category:Tech
+Difficulty:Medium
+Question:What is the main language used for styling web pages?
+A:HTML
+B:Python
+C:CSS
+D:Java
+Correct:C
+
+Category:Tech
+Difficulty:Medium
+Question:What does 'HTTP' stand for?
+A:High Text Transfer Protocol
+B:Hypertext Transfer Protocol
+C:Hyperlink Terminal Test Program
+D:High Tech Transmission Process
+Correct:B
+
+Category:Tech
+Difficulty:Easy
+Question:Which of these is an operating system?
+A:Intel
+B:Linux
+C:Nvidia
+D:Google Chrome
+Correct:B
+
+Category:Tech
+Difficulty:Hard
+Question:What is the port number for HTTPS?
+A:80
+B:21
+C:443
+D:25
+Correct:C
+
+Category:Tech
+Difficulty:Medium
+Question:Who is known as the father of the World Wide Web?
+A:Bill Gates
+B:Tim Berners-Lee
+C:Steve Jobs
+D:Mark Zuckerberg
+Correct:B
+
+Category:Tech
+Difficulty:Easy
+Question:What is the smallest unit of digital information?
+A:Byte
+B:Bit
+C:Nibble
+D:Pixel
+Correct:B
+
+Category:Tech
+Difficulty:Medium
+Question:Which programming language is often used for Data Science?
+A:Swift
+B:C++
+C:Python
+D:PHP
+Correct:C
+
+Category:Tech
+Difficulty:Hard
+Question:What does 'SQL' stand for?
+A:Standard Query Language
+B:Structured Query Language
+C:Sequential Query List
+D:Simple Quantified Logic
+Correct:B
+
+Category:Tech
+Difficulty:Easy
+Question:What does 'URL' stand for?
+A:Universal Resource Locator
+B:Uniform Resource Locator
+C:United Resource Link
+D:Universal Radio Link
+Correct:B
+
+Category:Tech
+Difficulty:Medium
+Question:In computer hardware, what is the 'Motherboard'?
+A:The power supply
+B:The main circuit board
+C:The cooling system
+D:The monitor screen
+Correct:B
+
+Category:Tech
+Difficulty:Hard
+Question:Which protocol is used to send emails?
+A:FTP
+B:SMTP
+C:HTTP
+D:SNMP
+Correct:B
+
+Category:Tech
+Difficulty:Easy
+Question:What is a 'firewall' used for?
+A:Cooling the PC
+B:Network security
+C:Faster internet
+D:Storage
+Correct:B
+
+Category:Tech
+Difficulty:Medium
+Question:Which of these is a 'Cloud Storage' service?
+A:Dropbox
+B:Photoshop
+C:Excel
+D:Windows
+Correct:A
+
+Category:Tech
+Difficulty:Medium
+Question:What is the binary representation of the decimal number 5?
+A:101
+B:110
+C:011
+D:111
+Correct:A
+
+Category:Tech
+Difficulty:Hard
+Question:What does 'API' stand for?
+A:Application Programming Interface
+B:Automatic Processing Information
+C:Advanced Program Integration
+D:Array Programming Index
+Correct:A
+
+Category:Tech
+Difficulty:Easy
+Question:Which device is used to input text into a computer?
+A:Monitor
+B:Mouse
+C:Keyboard
+D:Printer
+Correct:C
+
+Category:Tech
+Difficulty:Medium
+Question:Which company owns Android?
+A:Apple
+B:Microsoft
+C:Google
+D:Oracle
+Correct:C
+
+Category:Tech
+Difficulty:Hard
+Question:What is 'Open Source' software?
+A:Software that is free to buy
+B:Software with source code available to the public
+C:Software that only works on Linux
+D:Software without a user interface
+Correct:B
+
+Category:Physics
+Difficulty:Easy
+Question:What is the unit of force?
+A:Joule
+B:Watt
+C:Newton
+D:Pascal
+Correct:C
+
+Category:Physics
+Difficulty:Easy
+Question:What is the speed of light in a vacuum?
+A:300,000 km/s
+B:150,000 km/s
+C:500,000 km/s
+D:1,000,000 km/s
+Correct:A
+
+Category:Physics
+Difficulty:Medium
+Question:What is the first law of motion also known as?
+A:Law of Force
+B:Law of Inertia
+C:Law of Action-Reaction
+D:Law of Gravity
+Correct:B
+
+Category:Physics
+Difficulty:Medium
+Question:Which particle in an atom has a negative charge?
+A:Proton
+B:Neutron
+C:Electron
+D:Nucleus
+Correct:C
+
+Category:Physics
+Difficulty:Hard
+Question:What is the value of the acceleration due to gravity on Earth?
+A:5.8 m/s²
+B:9.8 m/s²
+C:12.4 m/s²
+D:3.2 m/s²
+Correct:B
+
+Category:Physics
+Difficulty:Medium
+Question:What kind of lens is used in a magnifying glass?
+A:Concave
+B:Convex
+C:Plane
+D:Cylindrical
+Correct:B
+
+Category:Physics
+Difficulty:Easy
+Question:Which instrument measures atmospheric pressure?
+A:Thermometer
+B:Barometer
+C:Anemometer
+D:Hygrometer
+Correct:B
+
+Category:Physics
+Difficulty:Hard
+Question:What is the SI unit of electric current?
+A:Volt
+B:Ohm
+C:Ampere
+D:Coulomb
+Correct:C
+
+Category:Physics
+Difficulty:Medium
+Question:In physics, what is 'Work' defined as?
+A:Force × Time
+B:Mass × Acceleration
+C:Force × Displacement
+D:Mass ÷ Volume
+Correct:C
+
+Category:Physics
+Difficulty:Easy
+Question:Energy of motion is called:
+A:Potential Energy
+B:Kinetic Energy
+C:Thermal Energy
+D:Nuclear Energy
+Correct:B
+
+Category:Physics
+Difficulty:Hard
+Question:What does the 'E' stand for in Einstein’s equation ?
+A:Electron
+B:Energy
+C:Entropy
+D:Element
+Correct:B
+
+Category:Physics
+Difficulty:Medium
+Question:Which color of light has the longest wavelength?
+A:Blue
+B:Violet
+C:Red
+D:Green
+Correct:C
+
+Category:Physics
+Difficulty:Easy
+Question:What is the source of solar energy?
+A:Nuclear Fission
+B:Nuclear Fusion
+C:Chemical Burning
+D:Gravitational Collapse
+Correct:B
+
+Category:Physics
+Difficulty:Medium
+Question:Resistance is measured in:
+A:Volts
+B:Watts
+C:Ohms
+D:Amperes
+Correct:C
+
+Category:Physics
+Difficulty:Hard
+Question:Who discovered the Law of Universal Gravitation?
+A:Galileo Galilei
+B:Isaac Newton
+C:Albert Einstein
+D:Niels Bohr
+Correct:B
+
+Category:Physics
+Difficulty:Easy
+Question:Sound travels fastest through which medium?
+A:Air
+B:Water
+C:Steel
+D:Vacuum
+Correct:C
+
+Category:Physics
+Difficulty:Hard
+Question:What is the absolute zero temperature in Celsius?
+A:0°C
+B:-100°C
+C:-273.15°C
+D:-32°C
+Correct:C
+
+Category:Physics
+Difficulty:Medium
+Question:What is the process of a solid turning directly into a gas?
+A:Evaporation
+B:Sublimation
+C:Condensation
+D:Freezing
+Correct:B
+
+Category:Physics
+Difficulty:Easy
+Question:A vector quantity has both magnitude and:
+A:Mass
+B:Direction
+C:Time
+D:Speed
+Correct:B
+
+Category:Physics
+Difficulty:Hard
+Question:Which law states that pressure is inversely proportional to volume?
+A:Charles's Law
+B:Boyle's Law
+C:Newton's Law
+D:Ohm's Law
+Correct:B
+
+Category:Biology
+Difficulty:Easy
+Question:What is the "powerhouse" of the cell?
+A:Nucleus
+B:Ribosome
+C:Mitochondria
+D:Vacuole
+Correct:C
+
+Category:Biology
+Difficulty:Easy
+Question:Which pigment gives plants their green color?
+A:Hemoglobin
+B:Chlorophyll
+C:Melanin
+D:Carotene
+Correct:B
+
+Category:Biology
+Difficulty:Medium
+Question:How many chambers are there in a human heart?
+A:2
+B:3
+C:4
+D:5
+Correct:C
+
+Category:Biology
+Difficulty:Medium
+Question:What is the primary function of Red Blood Cells?
+A:Fight infection
+B:Clot blood
+C:Transport oxygen
+D:Produce hormones
+Correct:C
+
+Category:Biology
+Difficulty:Hard
+Question:Which part of the brain controls balance and coordination?
+A:Cerebrum
+B:Brainstem
+C:Cerebellum
+D:Thalamus
+Correct:C
+
+Category:Biology
+Difficulty:Easy
+Question:What is the basic unit of life?
+A:Tissue
+B:Organ
+C:Cell
+D:Atom
+Correct:C
+
+Category:Biology
+Difficulty:Medium
+Question:Which molecule carries genetic information?
+A:ATP
+B:DNA
+C:RNA
+D:Protein
+Correct:B
+
+Category:Biology
+Difficulty:Hard
+Question:What is the process by which plants make their own food?
+A:Respiration
+B:Photosynthesis
+C:Fermentation
+D:Transpiration
+Correct:B
+
+Category:Biology
+Difficulty:Easy
+Question:Which organ is responsible for pumping blood?
+A:Lungs
+B:Liver
+C:Heart
+D:Kidney
+Correct:C
+
+Category:Biology
+Difficulty:Medium
+Question:How many pairs of chromosomes do humans typically have?
+A:20
+B:23
+C:46
+D:48
+Correct:B
+
+Category:Biology
+Difficulty:Hard
+Question:Which vitamin is produced when skin is exposed to sunlight?
+A:Vitamin A
+B:Vitamin B12
+C:Vitamin C
+D:Vitamin D
+Correct:D
+
+Category:Biology
+Difficulty:Easy
+Question:What is the largest organ in the human body?
+A:Liver
+B:Lungs
+C:Skin
+D:Brain
+Correct:C
+
+Category:Biology
+Difficulty:Medium
+Question:What type of organism is yeast?
+A:Bacteria
+B:Virus
+C:Fungus
+D:Plant
+Correct:C
+
+Category:Biology
+Difficulty:Hard
+Question:What is the movement of water across a semi-permeable membrane called?
+A:Diffusion
+B:Osmosis
+C:Active Transport
+D:Phagocytosis
+Correct:B
+
+Category:Biology
+Difficulty:Medium
+Question:Which gas do humans exhale as a waste product?
+A:Oxygen
+B:Nitrogen
+C:Carbon Dioxide
+D:Hydrogen
+Correct:C
+
+Category:Biology
+Difficulty:Easy
+Question:A person who studies living things is called a:
+A:Physicist
+B:Geologist
+C:Biologist
+D:Chemist
+Correct:C
+
+Category:Biology
+Difficulty:Hard
+Question:What is the name of the bone in the upper leg?
+A:Tibia
+B:Fibula
+C:Femur
+D:Humerus
+Correct:C
+
+Category:Biology
+Difficulty:Medium
+Question:Where does most of the nutrient absorption occur in the digestive system?
+A:Stomach
+B:Large Intestine
+C:Small Intestine
+D:Esophagus
+Correct:C
+
+Category:Biology
+Difficulty:Easy
+Question:What do bees collect from flowers to make honey?
+A:Pollen
+B:Nectar
+C:Sap
+D:Petals
+Correct:B
+
+Category:Biology
+Difficulty:Hard
+Question:What is the study of heredity called?
+A:Ecology
+B:Genetics
+C:Anatomy
+D:Microbiology
+Correct:B
+
+Category:Chemistry
+Difficulty:Easy
+Question:What is the chemical symbol for Gold?
+A:Ag
+B:Gd
+C:Au
+D:Fe
+Correct:C
+
+Category:Chemistry
+Difficulty:Easy
+Question:What is the most abundant gas in Earth's atmosphere?
+A:Oxygen
+B:Carbon Dioxide
+C:Nitrogen
+D:Argon
+Correct:C
+
+Category:Chemistry
+Difficulty:Medium
+Question:What is the pH of pure water?
+A:5
+B:7
+C:9
+D:14
+Correct:B
+
+Category:Chemistry
+Difficulty:Medium
+Question:Which element has the atomic number 1?
+A:Helium
+B:Oxygen
+C:Hydrogen
+D:Carbon
+Correct:C
+
+Category:Chemistry
+Difficulty:Hard
+Question:What is the chemical formula for table salt?
+A:HCl
+B:NaOH
+C:NaCl
+D:KCl
+Correct:C
+
+Category:Chemistry
+Difficulty:Medium
+Question:What is the lightest element in the periodic table?
+A:Helium
+B:Hydrogen
+C:Lithium
+D:Beryllium
+Correct:B
+
+Category:Chemistry
+Difficulty:Easy
+Question:Which state of matter has a definite volume but no definite shape?
+A:Solid
+B:Liquid
+C:Gas
+D:Plasma
+Correct:B
+
+Category:Chemistry
+Difficulty:Hard
+Question:What is the name of the process when a gas turns into a liquid?
+A:Evaporation
+B:Condensation
+C:Freezing
+D:Melting
+Correct:B
+
+Category:Chemistry
+Difficulty:Easy
+Question:What is the chemical symbol for Water?
+A:CO2
+B:H2O
+C:O2
+D:HO
+Correct:B
+
+Category:Chemistry
+Difficulty:Medium
+Question:An atom with a different number of neutrons than protons is called:
+A:Ion
+B:Isotope
+C:Molecule
+D:Compound
+Correct:B
+
+Category:Chemistry
+Difficulty:Hard
+Question:What is the common name for Solid Carbon Dioxide?
+A:Dry Ice
+B:Quartz
+C:Slaked Lime
+D:Baking Soda
+Correct:A
+
+Category:Chemistry
+Difficulty:Medium
+Question:Which metal is liquid at room temperature?
+A:Lead
+B:Mercury
+C:Iron
+D:Aluminum
+Correct:B
+
+Category:Chemistry
+Difficulty:Easy
+Question:What is the center of an atom called?
+A:Proton
+B:Nucleus
+C:Electron
+D:Shell
+Correct:B
+
+Category:Chemistry
+Difficulty:Medium
+Question:What are the columns in the periodic table called?
+A:Rows
+B:Periods
+C:Groups
+D:Levels
+Correct:C
+
+Category:Chemistry
+Difficulty:Hard
+Question:What is the main component of natural gas?
+A:Ethane
+B:Butane
+C:Methane
+D:Propane
+Correct:C
+
+Category:Chemistry
+Difficulty:Easy
+Question:What type of bond involves sharing electrons?
+A:Ionic
+B:Covalent
+C:Metallic
+D:Hydrogen
+Correct:B
+
+Category:Chemistry
+Difficulty:Medium
+Question:A substance with a pH less than 7 is:
+A:Basic
+B:Neutral
+C:Acidic
+D:Alkaline
+Correct:C
+
+Category:Chemistry
+Difficulty:Hard
+Question:Who created the first version of the periodic table?
+A:Marie Curie
+B:Dmitri Mendeleev
+C:Antoine Lavoisier
+D:John Dalton
+Correct:B
+
+Category:Chemistry
+Difficulty:Easy
+Question:What is the symbol for Iron?
+A:Ir
+B:In
+C:Fe
+D:Au
+Correct:C
+
+Category:Chemistry
+Difficulty:Medium
+Question:Which gas is essential for combustion (burning)?
+A:Nitrogen
+B:Hydrogen
+C:Oxygen
+D:Helium
+Correct:C
+
+Category:Maths
+Difficulty:Easy
+Question:What is the square root of 64?
+A:6
+B:7
+C:8
+D:9
+Correct:C
+
+Category:Maths
+Difficulty:Easy
+Question:What is 60 ÷ 1?
+A:50
+B:60
+C:70
+D:80
+Correct:B
+
+Category:Maths
+Difficulty:Medium
+Question:What is the value of Pi (π) to two decimal places?
+A:3.12
+B:3.14
+C:3.16
+D:3.18
+Correct:B
+
+Category:Maths
+Difficulty:Medium
+Question:A triangle with three equal sides is called:
+A:Isosceles
+B:Scalene
+C:Equilateral
+D:Right-angled
+Correct:C
+
+Category:Maths
+Difficulty:Hard
+Question:What is the sum of interior angles of a pentagon?
+A:360°
+B:540°
+C:720°
+D:180°
+Correct:B
+
+Category:Maths
+Difficulty:Easy
+Question:What is 11 × 1?
+A:10
+B:11
+C:12
+D:13
+Correct:B
+
+Category:Maths
+Difficulty:Medium
+Question:Solve for x: 2x = 10
+A:5
+B:10
+C:15
+D:20
+Correct:A
+
+Category:Maths
+Difficulty:Hard
+Question:What is the derivative of x²?
+A: x
+B: 2x
+C: x²
+D: 2
+Correct:B
+
+Category:Maths
+Difficulty:Easy
+Question:How many sides does a hexagon have?
+A:5
+B:6
+C:7
+D:8
+Correct:B
+
+Category:Maths
+Difficulty:Medium
+Question:What is 2⁵?
+A:10
+B:16
+C:32
+D:64
+Correct:C
+
+Category:Maths
+Difficulty:Hard
+Question:If a circle has a radius of 7, what is its approximate circumference? (Use π ≈ 3.14)
+A:14
+B:22
+C:44
+D:49
+Correct:C
+
+Category:Maths
+Difficulty:Easy
+Question:What is the name for an angle greater than 90° but less than 180°?
+A:Acute
+B:Right
+C:Obtuse
+D:Reflex
+Correct:C
+
+Category:Maths
+Difficulty:Medium
+Question:What is the median of the numbers 1, 3, 5, 7, 9?
+A:3
+B:5
+C:7
+D:9
+Correct:B
+
+Category:Maths
+Difficulty:Hard
+Question:What is the value of 5 factorial (5!)?
+A:25
+B:60
+C:120
+D:500
+Correct:C
+
+Category:Maths
+Difficulty:Easy
+Question:What is 40 × 1?
+A:240
+B:40
+C:60
+D:80
+Correct:B
+
+Category:Maths
+Difficulty:Medium
+Question:A prime number has how many factors?
+A:1
+B:2
+C:3
+D:4
+Correct:B
+
+Category:Maths
+Difficulty:Hard
+Question:What is the Pythagorean theorem formula?
+A:a² + b² = c
+B:a² + b² = c²
+C:a + b = c²
+D:a² - b² = c²
+Correct:B
+
+Category:Maths
+Difficulty:Easy
+Question:What is the perimeter of a square with side length 5?
+A:10
+B:15
+C:20
+D:25
+Correct:C
+
+Category:Maths
+Difficulty:Medium
+Question:What is 50% of 100?
+A:25
+B:40
+C:50
+D:100
+Correct:C
+
+Category:Maths
+Difficulty:Hard
+Question:In statistics, what is the 'mode'?
+A:The average
+B:The middle value
+C:The most frequent value
+D:The difference between highest and lowest
+Correct:C
+
+
